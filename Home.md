@@ -1,7 +1,7 @@
 # Перелік існуючих процесів
 
 - 📂 Cropio
-    - ⚙ [Cropio. Monitor](./Proc_CropioMonitor)
+    - ⚙ [Cropio. Monitor](./Cropio.-Monitor)
     - ⚙ Cropio. Тревоги • 1. Создание
     - ⚙ Сropio. Тревоги • 2. Реагирование
     - ⚙ Сropio. Тревоги • 3. Устранение
